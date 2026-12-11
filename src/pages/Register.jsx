@@ -52,13 +52,14 @@ const Register = () => {
                 );
             }
 
-            // Registration successful
-            // Do not save token or authenticate user
+            // OTP sent successfully
+            // Navigate to OTP verification page
 
-            navigate("/login", {
+            navigate("/verify-otp", {
                 replace: true,
                 state: {
-                    message: "Registration successful! Please login."
+                    email: formData.email,
+                    message: result.message || "OTP sent to your email. Please verify."
                 }
             });
 
@@ -129,7 +130,7 @@ const Register = () => {
                         className="auth-button"
                         disabled={loading}
                     >
-                        {loading ? "Creating Account..." : "Register"}
+                        {loading ? "Sending OTP..." : "Register"}
                     </button>
 
                 </form>

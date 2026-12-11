@@ -5,7 +5,8 @@ import Navbar from "./components/Navbar";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
-
+import Home from "./pages/Home";
+import VerifyOTP from "./pages/verifyOTP";
 
 import { AuthProvider, useAuth } from "./context/AuthContext";
 
@@ -15,15 +16,11 @@ const ProtectedRoute = ({ children }) => {
     return token ? children : <Navigate to="/login" replace />;
 };
 
-
 const PublicRoute = ({ children }) => {
     const { token } = useAuth();
 
     return token ? <Navigate to="/dashboard" replace /> : children;
 };
-
-
-
 
 const AppContent = () => {
     return (
@@ -33,7 +30,14 @@ const AppContent = () => {
             <Routes>
                 <Route
                     path="/"
-                    element={<Navigate to="/login" replace />}
+                    element={
+                        <Home />
+                    }
+                />
+
+                <Route
+                    path="/verify-otp"
+                    element={<VerifyOTP />}
                 />
 
                 <Route
@@ -72,17 +76,14 @@ const AppContent = () => {
     );
 };
 
-
-
 function App() {
-
-  return (
-    <AuthProvider>
-            <BrowserRouter>
+    return (
+        <BrowserRouter>
+            <AuthProvider>
                 <AppContent />
-            </BrowserRouter>
-        </AuthProvider>
-  )
+            </AuthProvider>
+        </BrowserRouter>
+    );
 }
 
-export default App
+export default App;

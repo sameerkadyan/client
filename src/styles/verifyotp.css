@@ -1,0 +1,27 @@
+
+.success-message {
+    background-color: #e8f8ee;
+    color: #187a3d;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.resend-button {
+    border: none;
+    background: none;
+    color: #2563eb;
+    font-size: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.resend-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-card input {
+    letter-spacing: 3px;
+}

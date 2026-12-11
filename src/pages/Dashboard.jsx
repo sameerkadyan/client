@@ -1,88 +1,103 @@
 
-import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import "../styles/dashboard.css";
 
 const Dashboard = () => {
-    const { user, logout } = useAuth();
-    const navigate = useNavigate();
-
-    const handleLogout = () => {
-        logout();
-        navigate("/login", { replace: true });
-    };
+    const { user } = useAuth();
 
     return (
         <div className="dashboard-container">
 
-            <header className="dashboard-header">
-                <div className="dashboard-brand">
-                    <h2>My Dashboard</h2>
-                    <span>Account Overview</span>
-                </div>
-
-                <button
-                    className="logout-btn"
-                    onClick={handleLogout}
-                >
-                    <span>↪</span> Logout
-                </button>
-            </header>
-
             <main className="dashboard-main">
 
-                <div className="dashboard-welcome">
+                {/* PAGE HEADER */}
+                <div className="dashboard-page-header">
+                    <div>
+                        <span className="dashboard-subtitle">
+                            ACCOUNT OVERVIEW
+                        </span>
+
+                        <h1>Dashboard</h1>
+
+                        <p>Manage and view your account information.</p>
+                    </div>
+
+                    <span className="account-status">
+                        <span className="status-dot"></span>
+                        Active Account
+                    </span>
+                </div>
+
+                {/* WELCOME SECTION */}
+                <section className="dashboard-welcome">
+
                     <div className="welcome-icon">
                         {user?.name?.charAt(0)?.toUpperCase() || "U"}
                     </div>
 
-                    <div>
-                        <h1>
+                    <div className="welcome-content">
+                        <h2>
                             Welcome, {user?.name || "User"}!
-                        </h1>
+                        </h2>
 
                         <p>
                             You have successfully logged in to your account.
+                            Welcome back!
                         </p>
                     </div>
-                </div>
 
-                <div className="dashboard-card">
+                </section>
+
+                {/* ACCOUNT INFORMATION */}
+                <section className="dashboard-card">
 
                     <div className="card-heading">
                         <div>
                             <h3>Account Details</h3>
-                            <p>Here is your registered account information.</p>
+                            <p>
+                                Your registered account information.
+                            </p>
                         </div>
 
-                        <span className="account-status">
-                            Active
-                        </span>
+                        <span className="card-icon">▦</span>
                     </div>
 
                     <div className="dashboard-info">
 
                         <div className="info-item">
-                            <span className="info-label">Full Name</span>
+                            <span className="info-label">
+                                FULL NAME
+                            </span>
+
                             <p>{user?.name || "Not available"}</p>
                         </div>
 
                         <div className="info-item">
-                            <span className="info-label">Email Address</span>
+                            <span className="info-label">
+                                EMAIL ADDRESS
+                            </span>
+
                             <p>{user?.email || "Not available"}</p>
                         </div>
 
                         <div className="info-item">
-                            <span className="info-label">User ID</span>
-                            <p>{user?.id || "Not available"}</p>
+                            <span className="info-label">
+                                USER ID
+                            </span>
+
+                            <p>{user?.id || user?._id || "Not available"}</p>
                         </div>
 
                     </div>
 
-                </div>
+                </section>
 
+                {/* FOOTER */}
                 <footer className="dashboard-footer">
-                    <p>© {new Date().getFullYear()} My Application. All rights reserved.</p>
+                    <p>
+                        © {new Date().getFullYear()} MyApp.
+                        All rights reserved.
+                    </p>
                 </footer>
 
             </main>
