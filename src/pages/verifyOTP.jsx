@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import "../styles/verifyOTP.css";
+import "../styles/verifyotp.css";
 
 const API_URL = "http://localhost:5000/api/auth";
 
