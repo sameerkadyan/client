@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import "../styles/login.css";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://server-he83.onrender.com/api/auth";
 
 const Login = () => {
     const navigate = useNavigate();

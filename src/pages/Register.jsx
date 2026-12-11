@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "../styles/register.css";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://server-he83.onrender.com/api/auth";
 
 const Register = () => {
     const navigate = useNavigate();
