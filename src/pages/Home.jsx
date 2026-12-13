@@ -104,7 +104,7 @@ const Home = () => {
                                 LinkedIn ↗
                             </a>
 
-                            <a href="mailto:your-email@example.com">
+                            <a href="mailto:gulshansameer51@gmail.com">
                                 Email ↗
                             </a>
 
