@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import profileImage from "../assets/images/sameer-kadyan.png"
 import "../styles/home.css";
 
 const Home = () => {
@@ -120,7 +121,7 @@ const Home = () => {
 
                         <div className="profile-image">
                             <img
-                                src="/sameer-kadyan.png"
+                                src={profileImage}
                                 alt="Sameer - Personal Profile"
                             />
                         </div>
