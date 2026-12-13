@@ -31,8 +31,8 @@ const Navbar = () => {
 
                 {/* BRAND */}
                 <Link to="/" className="navbar-brand" onClick={closeMenus}>
-                    <span className="brand-icon">M</span>
-                    <span className="brand-name">MyApp</span>
+                    <span className="brand-icon">S</span>
+                    <span className="brand-name">Sameer kadyan</span>
                 </Link>
 
                 {/* MOBILE MENU */}
