@@ -120,7 +120,7 @@ const Home = () => {
 
                         <div className="profile-image">
                             <img
-                                src="D:\\pro1\\client\\src\\assets\\sameer-kadyan.png"
+                                src="/sameer-kadyan.png"
                                 alt="Sameer - Personal Profile"
                             />
                         </div>
