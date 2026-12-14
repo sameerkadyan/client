@@ -63,7 +63,7 @@ const Home = () => {
 
                         <span className="hero-badge">
                             <span className="status-dot"></span>
-                            WELCOME TO MY PORTFOLIO
+                            Meri uplabhdiya hai yaha
                         </span>
 
                         <h1>
