@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import "../styles/navbar.css";
+import ThemeToggle from "./ThemeToggle";
 
 const Navbar = () => {
     const { user, token, logout } = useAuth();
@@ -145,6 +146,8 @@ const Navbar = () => {
                                 >
                                     Create Account
                                 </Link>
+
+                                <ThemeToggle/>
                             </>
                         )}
 
